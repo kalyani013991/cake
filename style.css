@@ -1,0 +1,37 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(cake.webp);
+    background-repeat: no-repeat;
+    background-size: 1300px 600px;
+}
+#text1{
+    color: gold;
+    font-size: 40px;
+    margin-top: 45px;
+    margin-left: 40px;
+   
+}
+#text2{
+    color: gold;
+    font-size: 40px;
+    margin-left: 40px;
+    
+}
+button{
+    height: 60px;
+    width: 120px;
+    background-color: rgb(211, 104, 184) ;
+    border-radius: 25px;
+}
+button a{
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    font-weight: bold;
+}
+button:hover{
+    background-color:gray;
+}
